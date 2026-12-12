@@ -1,0 +1,15 @@
+[project]
+name = "comfyui-crystools-offline"
+description = "Offline-ready, memory-guarded repackaging of ComfyUI-Crystools with zero startup pip/network side effects and preflight RAM/VRAM OOM guards."
+version = "1.27.5"
+license = { file = "LICENSE" }
+dependencies = []
+
+[project.urls]
+Repository = "https://github.com/allenflux/comfyui-crystools-offline"
+Upstream = "https://github.com/crystian/ComfyUI-Crystools"
+
+[tool.comfy]
+PublisherId = "thirdparty"
+DisplayName = "ComfyUI-Crystools (Offline)"
+Icon = ""
