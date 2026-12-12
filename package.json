@@ -11,8 +11,8 @@
     "validate": "npm run tsc && npm run lint"
   },
   "devDependencies": {
-    "@typescript-eslint/eslint-plugin": "6.18.1",
-    "@typescript-eslint/parser": "6.18.1",
+    "@typescript-eslint/eslint-plugin": "8.75.0",
+    "@typescript-eslint/parser": "8.75.0",
     "eslint": "8.56.0",
     "eslint-plugin-import": "2.29.1",
     "typescript": "5.3.3"
