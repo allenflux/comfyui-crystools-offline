@@ -1,4 +1,4 @@
-# ComfyUI-Crystools · 接线图册
+# Crystools · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[下一页](ports-02.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `Show any to JSON [Crystools]`　·　菜单 `crystools 🪛/Debugger`
 
-```mermaid
-flowchart LR
-    N["Show any to JSON"]
-    B["any_value · *"] -->|可选| N
-    N -->|输出| Z["string · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Show any to JSON · 接线图](art/node-001.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -44,15 +36,7 @@ flowchart LR
 
 工作流标识 `Show any [Crystools]`　·　菜单 `crystools 🪛/Debugger`
 
-```mermaid
-flowchart LR
-    N["Show any value to console/display"]
-    B["any_value · *<br/>console · BOOLEAN<br/>display · BOOLEAN<br/>prefix · STRING"] -->|可选| N
-    N --> Z["执行终点"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Show any value to console/display · 接线图](art/node-002.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -69,15 +53,7 @@ flowchart LR
 
 工作流标识 `Get resolution [Crystools]`　·　菜单 `crystools 🪛/Image`
 
-```mermaid
-flowchart LR
-    N["Get resolution"]
-    A["image · IMAGE"] -->|必填| N
-    N -->|输出| Z["width · INT<br/>height · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Get resolution · 接线图](art/node-003.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -93,15 +69,7 @@ flowchart LR
 
 工作流标识 `Load image with metadata [Crystools]`　·　菜单 `crystools 🪛/Image`
 
-```mermaid
-flowchart LR
-    N["Load image with metadata"]
-    A["image · COMBO"] -->|必填| N
-    N -->|输出| Z["image · IMAGE<br/>mask · MASK<br/>prompt · JSON<br/>Metadata RAW · METADATA_RAW"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Load image with metadata · 接线图](art/node-004.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -119,15 +87,7 @@ flowchart LR
 
 工作流标识 `Preview from image [Crystools]`　·　菜单 `crystools 🪛/Image`
 
-```mermaid
-flowchart LR
-    N["Preview from image"]
-    B["image · IMAGE"] -->|可选| N
-    N -->|输出| Z["Metadata RAW · METADATA_RAW"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Preview from image · 接线图](art/node-005.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -142,15 +102,7 @@ flowchart LR
 
 工作流标识 `Preview from metadata [Crystools]`　·　菜单 `crystools 🪛/Image`
 
-```mermaid
-flowchart LR
-    N["Preview from metadata"]
-    B["metadata_raw · METADATA_RAW"] -->|可选| N
-    N -->|输出| Z["Metadata RAW · METADATA_RAW"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Preview from metadata · 接线图](art/node-006.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -165,17 +117,7 @@ flowchart LR
 
 工作流标识 `Save image with extra metadata [Crystools]`　·　菜单 `crystools 🪛/Image`
 
-```mermaid
-flowchart LR
-    N["Save image with extra metadata"]
-    A["filename_prefix · STRING<br/>image · IMAGE<br/>with_workflow · BOOLEAN"] -->|必填| N
-    B["metadata_extra · STRING"] -->|可选| N
-    N -->|输出| Z["Metadata RAW · METADATA_RAW"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Save image with extra metadata · 接线图](art/node-007.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -193,15 +135,7 @@ flowchart LR
 
 工作流标识 `List of any [Crystools]`　·　菜单 `crystools 🪛/List`
 
-```mermaid
-flowchart LR
-    N["List of any"]
-    B["any_1 · *<br/>any_2 · *<br/>any_3 · *<br/>any_4 · *<br/>另有 4 项"] -->|可选| N
-    N -->|输出| Z["any_list · COMBO"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 List of any · 接线图](art/node-008.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -221,15 +155,7 @@ flowchart LR
 
 工作流标识 `List of strings [Crystools]`　·　菜单 `crystools 🪛/List`
 
-```mermaid
-flowchart LR
-    N["List of strings"]
-    B["delimiter · STRING<br/>string_1 · STRING<br/>string_2 · STRING<br/>string_3 · STRING<br/>另有 5 项"] -->|可选| N
-    N -->|输出| Z["concatenated · STRING<br/>list_string · ListString"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 List of strings · 接线图](art/node-009.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -251,15 +177,7 @@ flowchart LR
 
 工作流标识 `Metadata comparator [Crystools]`　·　菜单 `crystools 🪛/Metadata`
 
-```mermaid
-flowchart LR
-    N["Metadata comparator"]
-    A["metadata_raw_new · METADATA_RAW<br/>metadata_raw_old · METADATA_RAW<br/>what · COMBO"] -->|必填| N
-    N -->|输出| Z["diff · JSON"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Metadata comparator · 接线图](art/node-010.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

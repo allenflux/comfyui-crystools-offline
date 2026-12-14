@@ -1,4 +1,4 @@
-# ComfyUI-Crystools · 接线图册
+# Crystools · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-02.md)
 
@@ -20,15 +20,7 @@
 
 工作流标识 `Switch from any [Crystools]`　·　菜单 `crystools 🪛/Switch`
 
-```mermaid
-flowchart LR
-    N["Switch from any"]
-    A["any · *<br/>boolean · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["on_true · *<br/>on_false · *"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Switch from any · 接线图](art/node-021.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -43,15 +35,7 @@ flowchart LR
 
 工作流标识 `Switch image [Crystools]`　·　菜单 `crystools 🪛/Switch`
 
-```mermaid
-flowchart LR
-    N["Switch image"]
-    A["boolean · BOOLEAN<br/>on_false · IMAGE<br/>on_true · IMAGE"] -->|必填| N
-    N -->|输出| Z["image · IMAGE"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Switch image · 接线图](art/node-022.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -66,15 +50,7 @@ flowchart LR
 
 工作流标识 `Switch latent [Crystools]`　·　菜单 `crystools 🪛/Switch`
 
-```mermaid
-flowchart LR
-    N["Switch latent"]
-    A["boolean · BOOLEAN<br/>on_false · LATENT<br/>on_true · LATENT"] -->|必填| N
-    N -->|输出| Z["latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Switch latent · 接线图](art/node-023.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -89,15 +65,7 @@ flowchart LR
 
 工作流标识 `Switch mask [Crystools]`　·　菜单 `crystools 🪛/Switch`
 
-```mermaid
-flowchart LR
-    N["Switch mask"]
-    A["boolean · BOOLEAN<br/>on_false · MASK<br/>on_true · MASK"] -->|必填| N
-    N -->|输出| Z["mask · MASK"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Switch mask · 接线图](art/node-024.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -112,15 +80,7 @@ flowchart LR
 
 工作流标识 `Switch string [Crystools]`　·　菜单 `crystools 🪛/Switch`
 
-```mermaid
-flowchart LR
-    N["Switch string"]
-    A["boolean · BOOLEAN<br/>on_false · STRING<br/>on_true · STRING"] -->|必填| N
-    N -->|输出| Z["string · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Switch string · 接线图](art/node-025.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -135,15 +95,7 @@ flowchart LR
 
 工作流标识 `JSON comparator [Crystools]`　·　菜单 `crystools 🪛/Utils`
 
-```mermaid
-flowchart LR
-    N["JSON comparator"]
-    A["json_new · JSON<br/>json_old · JSON"] -->|必填| N
-    N -->|输出| Z["json_compared · JSON"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 JSON comparator · 接线图](art/node-026.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -159,17 +111,7 @@ flowchart LR
 
 工作流标识 `JSON extractor [Crystools]`　·　菜单 `crystools 🪛/Utils`
 
-```mermaid
-flowchart LR
-    N["JSON extractor (BETA)"]
-    A["json · JSON"] -->|必填| N
-    B["default · STRING<br/>key · STRING"] -->|可选| N
-    N -->|输出| Z["any · *<br/>string · STRING<br/>int · INT<br/>float · FLOAT<br/>另有 1 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 JSON extractor (BETA) · 接线图](art/node-027.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -188,15 +130,7 @@ flowchart LR
 
 工作流标识 `Read JSON file [Crystools]`　·　菜单 `crystools 🪛/Utils`
 
-```mermaid
-flowchart LR
-    N["Read JSON file (BETA)"]
-    B["path_to_json · STRING"] -->|可选| N
-    N -->|输出| Z["json · JSON"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Read JSON file (BETA) · 接线图](art/node-028.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -209,15 +143,7 @@ flowchart LR
 
 工作流标识 `Stats system [Crystools]`　·　菜单 `crystools 🪛/Utils`
 
-```mermaid
-flowchart LR
-    N["Stats system (powered by WAS)"]
-    A["latent · LATENT"] -->|必填| N
-    N -->|输出| Z["latent · LATENT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Stats system (powered by WAS) · 接线图](art/node-029.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|

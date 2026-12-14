@@ -1,4 +1,4 @@
-# ComfyUI-Crystools · 接线图册
+# Crystools · 接线图册
 
 [返回节点索引](../README.md#catalog)　·　[上一页](ports-01.md)　·　[下一页](ports-03.md)
 
@@ -21,15 +21,7 @@
 
 工作流标识 `Metadata extractor [Crystools]`　·　菜单 `crystools 🪛/Metadata`
 
-```mermaid
-flowchart LR
-    N["Metadata extractor"]
-    A["metadata_raw · METADATA_RAW"] -->|必填| N
-    N -->|输出| Z["prompt · JSON<br/>workflow · JSON<br/>file info · JSON<br/>raw to JSON · JSON<br/>另有 2 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Metadata extractor · 接线图](art/node-011.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -47,15 +39,7 @@ flowchart LR
 
 工作流标识 `Pipe from any [Crystools]`　·　菜单 `crystools 🪛/Pipe`
 
-```mermaid
-flowchart LR
-    N["Pipe from any"]
-    A["CPipeAny"] -->|必填| N
-    N -->|输出| Z["CPipeAny<br/>any_1 · *<br/>any_2 · *<br/>any_3 · *<br/>另有 3 项"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Pipe from any · 接线图](art/node-012.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -74,15 +58,7 @@ flowchart LR
 
 工作流标识 `Pipe to/edit any [Crystools]`　·　菜单 `crystools 🪛/Pipe`
 
-```mermaid
-flowchart LR
-    N["Pipe to/edit any"]
-    B["CPipeAny<br/>any_1 · *<br/>any_2 · *<br/>any_3 · *<br/>另有 3 项"] -->|可选| N
-    N -->|输出| Z["CPipeAny"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style B fill:#fef3c7,stroke:#d97706,color:#78350f
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Pipe to/edit any · 接线图](art/node-013.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -101,15 +77,7 @@ flowchart LR
 
 工作流标识 `Primitive boolean [Crystools]`　·　菜单 `crystools 🪛/Primitive`
 
-```mermaid
-flowchart LR
-    N["Primitive boolean"]
-    A["boolean · BOOLEAN"] -->|必填| N
-    N -->|输出| Z["boolean · BOOLEAN"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Primitive boolean · 接线图](art/node-014.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -122,15 +90,7 @@ flowchart LR
 
 工作流标识 `Primitive float [Crystools]`　·　菜单 `crystools 🪛/Primitive`
 
-```mermaid
-flowchart LR
-    N["Primitive float"]
-    A["float · FLOAT"] -->|必填| N
-    N -->|输出| Z["float · FLOAT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Primitive float · 接线图](art/node-015.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -143,15 +103,7 @@ flowchart LR
 
 工作流标识 `Primitive integer [Crystools]`　·　菜单 `crystools 🪛/Primitive`
 
-```mermaid
-flowchart LR
-    N["Primitive integer"]
-    A["int · INT"] -->|必填| N
-    N -->|输出| Z["int · INT"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Primitive integer · 接线图](art/node-016.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -164,15 +116,7 @@ flowchart LR
 
 工作流标识 `Primitive string [Crystools]`　·　菜单 `crystools 🪛/Primitive`
 
-```mermaid
-flowchart LR
-    N["Primitive string"]
-    A["string · STRING"] -->|必填| N
-    N -->|输出| Z["string · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Primitive string · 接线图](art/node-017.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -185,15 +129,7 @@ flowchart LR
 
 工作流标识 `Primitive string multiline [Crystools]`　·　菜单 `crystools 🪛/Primitive`
 
-```mermaid
-flowchart LR
-    N["Primitive string multiline"]
-    A["string · STRING"] -->|必填| N
-    N -->|输出| Z["string · STRING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Primitive string multiline · 接线图](art/node-018.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -206,15 +142,7 @@ flowchart LR
 
 工作流标识 `Switch any [Crystools]`　·　菜单 `crystools 🪛/Switch`
 
-```mermaid
-flowchart LR
-    N["Switch any"]
-    A["boolean · BOOLEAN<br/>on_false · *<br/>on_true · *"] -->|必填| N
-    N -->|输出| Z["*"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Switch any · 接线图](art/node-019.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
@@ -229,15 +157,7 @@ flowchart LR
 
 工作流标识 `Switch conditioning [Crystools]`　·　菜单 `crystools 🪛/Switch`
 
-```mermaid
-flowchart LR
-    N["Switch conditioning"]
-    A["boolean · BOOLEAN<br/>on_false · CONDITIONING<br/>on_true · CONDITIONING"] -->|必填| N
-    N -->|输出| Z["conditioning · CONDITIONING"]
-    style N fill:#ede9fe,stroke:#8b5cf6,color:#4c1d95
-    style A fill:#e0f2fe,stroke:#0284c7,color:#0c4a6e
-    style Z fill:#ccfbf1,stroke:#0d9488,color:#134e4a
-```
+![🪛 Switch conditioning · 接线图](art/node-020.svg)
 
 | 方向 | 端口或参数 | 数据类型 | 说明或取值 |
 |:---|:---|:---|:---|
